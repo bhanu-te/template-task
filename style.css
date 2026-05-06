@@ -1,0 +1,161 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background: #f1f1f1;
+}
+
+.container {
+    display: flex;
+}
+
+
+.sidebar {
+    width: 280px;
+    background: white;
+    padding: 20px;
+    height: 100vh;
+}
+
+.profile {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.sub {
+    color: gray;
+    margin: 10px 0 20px;
+}
+
+.menu {
+    list-style: none;
+}
+
+.menu li {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.menu .active {
+    color: teal;
+}
+
+.icons {
+    margin-top: 20px;
+}
+
+.icons span {
+    margin-right: 10px;
+}
+
+
+.main {
+    flex: 1;
+    padding: 25px;
+}
+
+
+.filter {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.filter button {
+    padding: 8px 12px;
+    border: none;
+    background: #ddd;
+    cursor: pointer;
+}
+
+.filter .active {
+    background: black;
+    color: white;
+}
+
+hr {
+    margin: 20px 0;
+}
+
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    width: 31%;
+    background: white;
+}
+
+.card img {
+    width: 100%;
+}
+
+.card-body {
+    padding: 10px;
+}
+
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+    gap: 10px;
+}
+
+.pagination span {
+    padding: 6px 12px;
+}
+
+.pagination .active {
+    background: black;
+    color: white;
+}
+
+.image-row {
+    display: flex;
+    gap: 20px;
+}
+
+.image-row img {
+    width: 50%;
+}
+
+
+.about {
+    margin: 20px 0;
+}
+
+
+.skills p {
+    margin-top: 10px;
+}
+
+.bar {
+    background: #ccc;
+    margin: 5px 0;
+}
+
+.bar div {
+    background: #555;
+    color: white;
+    text-align: center;
+    padding: 5px;
+}
+
+
+.btn {
+    margin-top: 15px;
+    padding: 10px;
+    background: #444;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
